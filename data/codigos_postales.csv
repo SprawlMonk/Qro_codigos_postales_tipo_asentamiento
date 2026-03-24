@@ -1,0 +1,950 @@
+Código Postal,Tipo de Asentamiento,Asentamiento
+76000,Colonia,Centro
+76000,Colonia,San José Inn
+76000,Fraccionamiento,La Cruz
+76000,Fraccionamiento,Rincón de San Andrés
+76000,Unidad habitacional,Mariano Escobedo
+76000,Unidad habitacional,Vicente Guerrero
+76000,Unidad habitacional,Rinconada de Morelos
+76010,Colonia,Las Campanas
+76010,Colonia,Niños Héroes
+76017,Equipamiento,Centro Universitario (U.A.Q.)
+76020,Colonia,Bosques del Acueducto
+76020,Colonia,Calesa
+76020,Colonia,Diligencias
+76020,Colonia,El Cortijo
+76020,Colonia,Jardines de Querétaro
+76020,Barrio,La Cruz
+76020,Colonia,Pathé
+76020,Colonia,San Javier
+76020,Fraccionamiento,Los Arcos
+76020,Fraccionamiento,Privada Misterios
+76024,Barrio,La Peñita
+76024,Colonia,Karina
+76024,Fraccionamiento,La Peñita
+76024,Fraccionamiento,Calesa 2a Sección
+76024,Fraccionamiento,El Cortijo
+76024,Fraccionamiento,Villa los Arcos
+76024,Fraccionamiento,El Cortijo II
+76024,Fraccionamiento,Seminario
+76024,Fraccionamiento,Del Río
+76025,Colonia,La Pastora
+76027,Fraccionamiento,Arboledas del Río
+76028,Colonia,Universidad
+76030,Colonia,Casa Blanca
+76030,Colonia,Cimatario
+76030,Colonia,El Carrizal
+76030,Colonia,Estrella
+76030,Colonia,Las Fuentes
+76030,Colonia,Las Misiones
+76030,Unidad habitacional,Moderna
+76030,Colonia,San Ángel
+76030,Condominio,Privada Rincón de Fray Juan
+76030,Colonia,El Prado
+76037,Colonia,Mariano de las Casas
+76040,Colonia,Alameda
+76040,Colonia,Aragón
+76040,Colonia,Las Palmas
+76040,Colonia,Mercurio
+76040,Colonia,Observatorio
+76040,Colonia,Panamericano
+76040,Colonia,Valle Alameda
+76040,Colonia,Villas del Sur
+76040,Unidad habitacional,Andalucía
+76046,Fraccionamiento,El Laurel
+76046,Colonia,Villas del Sol
+76046,Fraccionamiento,Panorámico
+76047,Colonia,El Marqués
+76047,Colonia,Quintas del Marqués
+76048,Colonia,Arquitos
+76049,Colonia,Loma Bonita
+76050,Colonia,Carretas
+76057,Colonia,Hidalgo
+76058,Barrio,San Francisquito
+76059,Zona comercial,Plaza de las Américas
+76060,Colonia,Loma Dorada
+76060,Zona comercial,Vista Dorada
+76060,Condominio,La Virgen
+76060,Condominio,Sámara Habitat
+76060,Fraccionamiento,Milenio III
+76060,Fraccionamiento,Cumbres del Mirador
+76063,Colonia,Vista Hermosa
+76063,Fraccionamiento,Villas del Oriente
+76063,Fraccionamiento,Cuesta Bonita
+76063,Fraccionamiento,Pedregal de Vista Hermosa
+76067,Colonia,La Laguna
+76069,Colonia,Jardines de Hércules
+76069,Colonia,2 de Abril
+76069,Fraccionamiento,El Bosque
+76069,Colonia,El Limonar
+76069,Colonia,Tejas
+76069,Colonia,Hércules
+76069,Colonia,8 de Diciembre
+76069,Fraccionamiento,Bugambilias
+76069,Barrio,La Estación
+76069,Colonia,San José de los Perales
+76069,Colonia,La Cuesta
+76069,Colonia,La Estación 2a. Sección
+76069,Colonia,Nuevo Morelos
+76070,Colonia,Corregidora (Burocrata)
+76070,Colonia,Prados del Mirador
+76070,Unidad habitacional,Vista
+76070,Fraccionamiento,El Retiro
+76070,Fraccionamiento,Loma Linda
+76070,Unidad habitacional,Conjunto Terranova
+76074,Fraccionamiento,La Alhambra
+76074,Fraccionamiento,Vista Alegre
+76074,Fraccionamiento,Vista Alegre 2a. Sección
+76074,Fraccionamiento,Vista Alegre 3a. Sección
+76074,Fraccionamiento,Palomar del Duque
+76079,Colonia,Balaustradas
+76079,Fraccionamiento,Quinta Balaustradas
+76080,Colonia,Lomas de Casa Blanca
+76080,Colonia,Presidentes
+76085,Colonia,Azteca
+76085,Colonia,Arte Mexicano
+76085,Colonia,El Marqués Querétano
+76085,Colonia,Lomas del Cimatario
+76085,Colonia,Universo 2000
+76085,Fraccionamiento,Colinas del Sur
+76085,Colonia,Fraternidad de Santiago
+76085,Colonia,Vistas del Cimatario
+76085,Colonia,Lomas del Valle
+76085,Fraccionamiento,La Unión
+76085,Colonia,Altos del Cimatario
+76085,Colonia,Bosques del Cimatario
+76085,Colonia,Rincón del Cimatario
+76086,Colonia,Reforma Agraria
+76086,Colonia,Reforma Agraria 2a Sección
+76086,Colonia,Reforma Agraria 3a Sección
+76086,Colonia,Reforma Agraria 4a Sección
+76086,Colonia,Reforma Agraria 5a Sección
+76087,Colonia,Lázaro Cárdenas
+76087,Colonia,Comerciantes
+76087,Colonia,Jacarandas
+76087,Fraccionamiento,Monte Real
+76087,Colonia,Mirador del Cimatario
+76087,Fraccionamiento,Monte Blanco I
+76087,Fraccionamiento,Vista Azul
+76087,Fraccionamiento,Villas del Rincón
+76087,Fraccionamiento,Constelación
+76087,Colonia,Bosques del Cimatario 2a. Sección
+76087,Colonia,Zapata Vive
+76087,Colonia,Bosques de Querétaro
+76087,Fraccionamiento,Unidad Roma
+76087,Colonia,Cuitláhuac
+76087,Fraccionamiento,Praderas del Sol
+76087,Fraccionamiento,Campestre Italiana
+76087,Fraccionamiento,Lomas de Pasteur
+76087,Fraccionamiento,Villas del Cimatario
+76087,Fraccionamiento,Jardines del Cimatario
+76087,Fraccionamiento,San Andrés
+76087,Fraccionamiento,Huertas del Cimatario
+76087,Colonia,Linderos del Cimatario
+76087,Colonia,Prados de Querétaro
+76087,Colonia,Bosques de las Lomas
+76087,Colonia,Pedregal del Cimatario
+76087,Fraccionamiento,Misión Cimatario
+76087,Colonia,Bellavista
+76087,Colonia,Manantiales del Cimatario
+76087,Colonia,Raquel Trejo Ortiz
+76087,Colonia,Prados del Cimatario
+76087,Fraccionamiento,Monte Blanco II
+76087,Fraccionamiento,Monte Blanco III
+76090,Colonia,Colinas del Cimatario
+76090,Fraccionamiento,Cuadrante Centro Sur I
+76090,Colonia,Centro Sur
+76093,Fraccionamiento,Residencial Centro Sur
+76093,Fraccionamiento,Rinconada del Sur
+76093,Fraccionamiento,Claustros de la Corregidora 2
+76093,Fraccionamiento,Claustro del Marques
+76093,Fraccionamiento,Residencial Ángeles
+76093,Colonia,Claustros del Sur
+76093,Fraccionamiento,Claustros de la Corregidora I
+76093,Fraccionamiento,Claustros de Santiago
+76093,Fraccionamiento,Claustros de la Catedral
+76093,Fraccionamiento,Claustros de las Misiones
+76099,Colonia,Plazas del Sol 1a Sección
+76099,Fraccionamiento,Plazas del Sol 3a Sección
+76099,Colonia,Plazas del Sol 2a Sección
+76100,Fraccionamiento,La Castellana
+76100,Fraccionamiento,Q Home Valley
+76100,Fraccionamiento,El Destino
+76100,Fraccionamiento,Dolce Terra
+76100,Fraccionamiento,Vive
+76100,Fraccionamiento,Valle de Fresnos
+76100,Pueblo,Jurica
+76100,Fraccionamiento,Bleu
+76100,Fraccionamiento,Hacienda Juriquilla Santa Fe
+76100,Fraccionamiento,Atenas
+76100,Fraccionamiento,Rinconada Jurica
+76100,Colonia,El Bordo
+76100,Fraccionamiento,Valle de Juriquilla
+76100,Ejido,Jurica
+76100,Fraccionamiento,Valle de Juriquilla II
+76100,Fraccionamiento,Pontevedra
+76100,Fraccionamiento,Aura Juriquilla
+76100,Fraccionamiento,Villas Regency
+76100,Condominio,Life
+76100,Fraccionamiento,Laztana
+76100,Fraccionamiento,La Reserva
+76100,Colonia,Gobernantes
+76100,Fraccionamiento,Jurica Pinar
+76100,Fraccionamiento,Jurica
+76100,Fraccionamiento,Privada de los Portones
+76100,Colonia,Las Campanas
+76100,Fraccionamiento,Murano
+76110,Colonia,Satélite
+76110,Colonia,Cosmos (Satelite)
+76110,Colonia,Josefa Ortiz de Domínguez II
+76110,Colonia,Josefa Ortiz de Domínguez III
+76110,Colonia,Lomas de Satélite
+76110,Colonia,Josefa Ortiz de Domínguez IV
+76110,Colonia,Satélite Sección Andadores
+76110,Colonia,Satélite Sección Condominios
+76110,Colonia,Ampliación Satélite
+76113,Colonia,El Sol
+76113,Fraccionamiento,El Sol Residencial
+76113,Colonia,Rinconada del Sol
+76113,Colonia,Bosques del Sol
+76113,Colonia,La Luna
+76113,Fraccionamiento,Los Framboyanes
+76113,Colonia,Valle de San Pedro 2a Sección
+76113,Colonia,Plan Nuevo de Santa María
+76113,Colonia,Santa Isabel
+76113,Colonia,Alborada
+76113,Colonia,Tonatiuh 4a. Sección
+76113,Colonia,Tonatiuh
+76113,Colonia,Tonatiuh 2a. Sección
+76113,Colonia,Tonatiuh 3a. Sección
+76113,Fraccionamiento,El Arcángel
+76113,Colonia,Valle de San Pedro
+76113,Fraccionamiento,Rancho San Pedro
+76114,Colonia,El Rocío
+76114,Colonia,Los Sauces
+76114,Colonia,El Rocío II
+76114,Colonia,Don Manuel
+76114,Colonia,Puerta del Sol II
+76114,Colonia,La Huerta
+76114,Zona comercial,Sendero
+76114,Fraccionamiento,Lomas del Carmen
+76115,Colonia,El Garambullo
+76115,Fraccionamiento,Parque Santiago
+76116,Colonia,Benito Juárez
+76116,Colonia,Cerrito Colorado
+76116,Unidad habitacional,Ciudad del Sol Sección Valle de Santiago
+76116,Fraccionamiento,Real de la Loma
+76116,Fraccionamiento,Puerta Navarra
+76116,Zona comercial,Plaza Ikal
+76116,Fraccionamiento,Misión del Parque Residencial
+76116,Fraccionamiento,Lomas de San Pedro
+76116,Fraccionamiento,Stanza Residencial Punta Norte
+76116,Colonia,Valle Encantado
+76116,Colonia,Real de Moctezuma
+76116,Fraccionamiento,Misión del Mayorazgo
+76116,Fraccionamiento,Las Haciendas
+76116,Fraccionamiento,Dos Valles
+76116,Fraccionamiento,Misión Montejo
+76116,Fraccionamiento,La Loma VIII
+76116,Zona industrial,Parque Industrial Novatec Business
+76116,Colonia,Ex-Hacienda Santana
+76116,Colonia,Villas de Guadalupe
+76116,Colonia,Cerrito Colorado II
+76116,Colonia,Teotihuacan
+76116,Fraccionamiento,La Loma
+76116,Fraccionamiento,Vistas del Valle
+76116,Fraccionamiento,Querena
+76116,Condominio,La Cordillera
+76116,Fraccionamiento,Puerta del Sol
+76116,Fraccionamiento,Las Azucenas
+76116,Fraccionamiento,Colinas del Poniente
+76116,Fraccionamiento,Cerrito Colorado III
+76116,Fraccionamiento,Cerrito Colorado IV
+76116,Fraccionamiento,Cerrito Colorado V
+76116,Fraccionamiento,Cerrito Colorado VI
+76116,Fraccionamiento,Cerrito Colorado VII
+76116,Fraccionamiento,Bugambilias Residencial
+76116,Fraccionamiento,Rocio Sanz
+76116,Fraccionamiento,La Peña
+76116,Fraccionamiento,Geo Plazas
+76116,Fraccionamiento,Los Encinos
+76116,Fraccionamiento,Sierra Colorada
+76116,Colonia,Tenochtitlán
+76116,Colonia,Patria Nueva
+76116,Colonia,Ampliación Patria Nueva
+76116,Condominio,Chula Vista I
+76116,Colonia,Che Guevara (Axayacatl)
+76116,Fraccionamiento,La Loma IX
+76116,Colonia,25 de Diciembre
+76116,Fraccionamiento,Geovillas
+76116,Colonia,Tenochtitlán II
+76116,Fraccionamiento,Rinconada de las Fuentes
+76116,Fraccionamiento,Misión de Carrillo
+76116,Condominio,Chula Vista II
+76116,Fraccionamiento,Ciudad del Sol
+76116,Fraccionamiento,Misión de Carrillo II
+76116,Fraccionamiento,Loma Real
+76116,Colonia,Eucaliptos
+76116,Fraccionamiento,Lomas de San Ángel
+76116,Colonia,Las Camelinas
+76116,Colonia,Jardines de Azucenas
+76116,Colonia,Prados del Rincón 2a. Sección
+76116,Colonia,La Floresta
+76116,Fraccionamiento,Rinconada del Cerrito
+76117,Fraccionamiento,Insurgentes
+76117,Colonia,San Marcos
+76117,Colonia,Desarrollo Familiar
+76117,Colonia,Rubén Jaramillo
+76117,Colonia,San Pedro Mártir
+76117,Fraccionamiento,Fundadores
+76117,Colonia,Colinas de Santa Cruz 1a Sección
+76117,Colonia,Colinas de Santa Cruz 2a Sección
+76117,Fraccionamiento,Misión Fundadores
+76117,Colonia,Prados del Rincón
+76117,Colonia,Fernando de Tapia
+76117,Colonia,Pedregal de Buenos Aires
+76117,Colonia,Jardines del Sol
+76117,Colonia,San Marcos I
+76117,Colonia,La Esmeralda
+76117,Colonia,Laderas de San Pedro
+76117,Colonia,Comevi
+76117,Colonia,Francisco Javier Mina
+76117,Colonia,Centenario
+76118,Colonia,Francisco Villa I
+76118,Fraccionamiento,Hacienda Mompaní
+76118,Fraccionamiento,Monte Vesubio
+76118,Condominio,Katzura
+76118,Condominio,Monte Albán
+76118,Condominio,Monte Verde
+76118,Colonia,Huertas de Jurica
+76118,Condominio,Ángeles Mastretta
+76118,Colonia,Rosendo Salazar
+76118,Colonia,Morelos
+76118,Colonia,Francisco Villa II
+76118,Colonia,Miguel Hidalgo
+76118,Colonia,Loma Bonita
+76118,Colonia,10 de Abril
+76118,Colonia,Independencia
+76118,Fraccionamiento,Libertadores
+76118,Colonia,15 de Mayo
+76118,Colonia,Luis Donaldo Colosio
+76118,Fraccionamiento,Paseos de San Miguel
+76118,Fraccionamiento,Eduardo Loarca Castillo
+76118,Fraccionamiento,Jardines de Jurica
+76118,Colonia,El Romerillal
+76118,Fraccionamiento,Villas de San Miguel
+76118,Colonia,Paraíso
+76118,Fraccionamiento,Revolución
+76118,Colonia,Prados de Loma Bonita
+76118,Colonia,Leyes de Reforma
+76118,Colonia,El Tepeyac
+76118,Fraccionamiento,San Miguel
+76118,Fraccionamiento,Real del Marques Residencial
+76118,Colonia,5 de Febrero
+76118,Colonia,Lomas del Pedregal
+76120,Zona industrial,Benito Juárez
+76120,Zona industrial,Parque Microindustrial Santiago
+76121,Colonia,Las Américas
+76121,Colonia,Las Américas San Pablo
+76121,Unidad habitacional,San Pablo IV (INFONAVIT)
+76121,Colonia,Conquistadores
+76121,Unidad habitacional,San Pablo III (INFONAVIT)
+76121,Fraccionamiento,Movimiento Obrero
+76121,Colonia,Tlanese
+76121,Colonia,Altos de San Pablo
+76121,Colonia,Felipe Ángeles
+76121,Colonia,Puesta del Sol
+76121,Colonia,La Esperanza
+76121,Colonia,Nueva Esperanza
+76125,Colonia,Lomas del Mirador
+76125,Colonia,Cumbres del Bosque
+76125,Colonia,Vistas de San Pablo
+76125,Colonia,Fuentes de San Pablo
+76125,Colonia,Colinas de San Pablo
+76125,Fraccionamiento,Punta Palermo
+76125,Fraccionamiento,Quintas Bugambilias
+76125,Unidad habitacional,San Pablo II (INFONAVIT)
+76125,Unidad habitacional,San Pablo I (INFONAVIT)
+76125,Colonia,Desarrollo San Pablo II
+76125,Colonia,Desarrollo San Pablo I
+76125,Colonia,Terrazas de San Pablo
+76125,Fraccionamiento,Bellavista
+76125,Colonia,Los Robles
+76125,Colonia,Cipreses
+76125,Fraccionamiento,Lomas de San Pablo
+76125,Colonia,Sergio Villaseñor
+76125,Colonia,Jardines de Alborada
+76125,Colonia,La Condesa
+76125,Colonia,Balcones de San Pablo
+76125,Colonia,Nuevo Horizonte
+76125,Colonia,Valle de San Pablo
+76125,Fraccionamiento,FOVISSSTE San Pablo II
+76125,Unidad habitacional,Desarrollo San Pablo
+76125,Fraccionamiento,FOVISSSTE San Pablo I
+76125,Condominio,Rivera y Tamayo
+76125,Fraccionamiento,Punta San Carlos
+76125,Fraccionamiento,Misión Bucareli Sur
+76125,Colonia,Latinoamericana
+76125,Colonia,José María Bustamante
+76125,Colonia,Margaritas
+76125,Colonia,Proyección 2000
+76125,Fraccionamiento,Desarrollo San Ángel
+76127,Fraccionamiento,Raquet Club
+76127,Fraccionamiento,Arco de Piedra
+76127,Fraccionamiento,Torre de Piedra
+76127,Colonia,Laderas del Salitre
+76127,Colonia,Lomas del Tepeyac
+76127,Colonia,San Juan
+76127,Colonia,Granjenal
+76127,Colonia,Altos del Salitre
+76127,Fraccionamiento,La Herencia Residencial
+76127,Fraccionamiento,La Carmina
+76127,Colonia,El Salitre
+76127,Colonia,Cuitláhuac
+76127,Zona industrial,Parque Industrial Jurica
+76127,Fraccionamiento,Palmares
+76130,Colonia,Industrial
+76130,Colonia,Obrera
+76134,Colonia,El Tintero
+76134,Fraccionamiento,Villas del Tule
+76134,Fraccionamiento,Privada Bellavista
+76134,Colonia,Solidaridad 90
+76134,Colonia,Plutarco Elías Calles
+76134,Fraccionamiento,El Mirador
+76134,Fraccionamiento,El Tintero Dos (Las Margaritas)
+76134,Colonia,San Sebastián
+76134,Fraccionamiento,Santa Mónica
+76134,Fraccionamiento,Rancho Bellavista
+76135,Colonia,San Antonio de la Punta
+76135,Zona militar,Cuartel General 17/a
+76135,Fraccionamiento,Santo Niño
+76135,Fraccionamiento,Las Flores
+76135,Unidad habitacional,5 de Febrero
+76136,Colonia,José María Arteaga
+76137,Ranchería,Santa María de los Reyes
+76137,Colonia,Santa María Magdalena
+76137,Colonia,San Antonio del Maurel
+76137,Colonia,La Sierrita
+76137,Fraccionamiento,Fuentes Residencial
+76137,Colonia,Jardines del Valle
+76137,Fraccionamiento,La Aurora
+76137,Fraccionamiento,Santa Magdalena
+76137,Fraccionamiento,El Chamizal
+76137,Fraccionamiento,San José 2a Sección
+76137,Fraccionamiento,Ferrocarriles Sección Rinconada Santa Anita
+76138,Colonia,Felipe Carrillo Puerto
+76138,Colonia,Las Teresas
+76138,Colonia,El Progreso
+76138,Fraccionamiento,Santa Mónica 1a Sección
+76138,Colonia,Juan Diego
+76138,Fraccionamiento,El Arco
+76138,Condominio,Nuevo Carrillo
+76138,Fraccionamiento,Santa Mónica 2a Sección
+76138,Fraccionamiento,Ampolletas
+76138,Fraccionamiento,Luis Donaldo Colosio
+76138,Fraccionamiento,Rinconada Zimapán
+76138,Colonia,Valle del Mezquital
+76138,Colonia,El Higo
+76138,Fraccionamiento,Villas de Santa Mónica
+76138,Fraccionamiento,El Tintero
+76139,Colonia,Manuel Jurado
+76139,Colonia,Los Tabachines
+76139,Colonia,San José
+76139,Colonia,San Diego
+76139,Colonia,Los Laureles
+76139,Zona industrial,Carrillo
+76139,Fraccionamiento,La Higuera
+76140,Colonia,Arboledas
+76140,Colonia,Balcones Coloniales
+76140,Colonia,Colinas del Parque
+76140,Condominio,Álamos del Lago
+76140,Fraccionamiento,Vista 2000
+76140,Fraccionamiento,Viveros Residencial
+76140,Fraccionamiento,Villas del Parque
+76140,Colonia,Arboledas del Parque
+76140,Fraccionamiento,Privada Arboledas
+76140,Zona industrial,San Pedrito Peñuelas
+76140,Equipamiento,Parque Querétaro 2000
+76140,Condominio,Las Plazas
+76140,Fraccionamiento,Cedros Alcatraces
+76140,Fraccionamiento,Cedros Tilipanes
+76144,Unidad habitacional,Rancho San Antonio
+76144,Colonia,Bolaños
+76144,Fraccionamiento,El Pedregal de Querétaro
+76144,Fraccionamiento,Puerta del Cielo
+76144,Fraccionamiento,Balcones del Acueducto
+76146,Colonia,Lomas del Marqués
+76146,Fraccionamiento,La Vista Residencial
+76146,Fraccionamiento,La Cima
+76146,Fraccionamiento,Paseo San Junípero
+76146,Fraccionamiento,Nuevo Refugio
+76146,Fraccionamiento,La Espiga
+76146,Colonia,Ampliación El Refugio
+76146,Condominio,Natuur
+76146,Condominio,Vitea Gardens
+76146,Fraccionamiento,La Sierra Residencial
+76146,Condominio,La Ceiba
+76146,Fraccionamiento,Fuentes Residencial
+76146,Fraccionamiento,Lomas del Campanario
+76146,Fraccionamiento,Lomas del Campanario I
+76146,Fraccionamiento,Mirador del Campanario
+76146,Fraccionamiento,Villa Magna
+76146,Fraccionamiento,Altos del Marqués
+76146,Fraccionamiento,El Campanario
+76146,Colonia,La Purísima
+76146,Colonia,Bolaños
+76146,Fraccionamiento,Lomas del Campanario II
+76146,Fraccionamiento,Residencial El Refugio
+76146,Fraccionamiento,Villas Palmira
+76146,Fraccionamiento,Miradores del Marqués
+76146,Fraccionamiento,Lomas del Campanario III
+76147,Fraccionamiento,Valles de San José
+76147,Fraccionamiento,Constituyentes
+76147,Fraccionamiento,Privalia Ambienta
+76147,Colonia,Ejido Menchaca (Los Pinos)
+76147,Fraccionamiento,La Cantera
+76147,Colonia,Josefa Ortíz de Domínguez
+76147,Colonia,Vistas de San José
+76147,Fraccionamiento,Del Bosque
+76147,Fraccionamiento,La Marquesa
+76147,Fraccionamiento,Las Fuentes
+76147,Colonia,Menchaca I
+76147,Colonia,Cuauhtémoc
+76147,Colonia,Victoria Popular
+76147,Colonia,Rancho Menchaca (Ex-Hacienda Menchaca)
+76147,Colonia,Menchaca II
+76147,Colonia,Menchaca III
+76147,Colonia,San José el Alto
+76147,Colonia,Colinas de Menchaca
+76147,Colonia,Mujeres Independientes
+76147,Colonia,Buenos Aires
+76147,Colonia,Cinco Halcones
+76147,Colonia,Independencia
+76147,Colonia,Diana Laura Rojas
+76147,Colonia,Nueva Creación
+76147,Colonia,Real de España
+76147,Colonia,Santa Fe
+76147,Colonia,San Felipe
+76147,Fraccionamiento,Libertadores de América
+76147,Colonia,Renacimiento
+76147,Colonia,Lomas de San Miguel
+76147,Colonia,La Tinaja
+76147,Colonia,Jardines de San José
+76147,Colonia,Rancho Quemado
+76147,Colonia,Villas de San José
+76147,Colonia,Epigmenio González (El Oasis)
+76147,Colonia,Los Arroyitos
+76147,Colonia,La Ladera (Menchaca III)
+76147,Fraccionamiento,Vistana
+76147,Colonia,El Arcángel (La Guayina)
+76147,Colonia,Monarca
+76147,Colonia,Enrique Burgos (La Rinconada)
+76147,Colonia,Pedregal de San José
+76147,Colonia,San Ángel
+76147,Colonia,Palmas de San José
+76147,Colonia,Oasis
+76147,Colonia,Jardines de San José 3a. Sección
+76147,Colonia,Colinas de Menchaca 2a Sección
+76147,Colonia,Lomas de San José
+76147,Fraccionamiento,Fray Junípero Serra
+76147,Colonia,La Ladera
+76147,Fraccionamiento,Los Huertos
+76147,Colonia,Jardines de San José 2a. Sección
+76147,Fraccionamiento,Ignacio Pérez
+76147,Colonia,Generación 2000
+76147,Colonia,Lomas de Menchaca
+76147,Colonia,Rinconada las Joyas
+76147,Colonia,Antorchista
+76148,Fraccionamiento,Puerta de Belén
+76148,Colonia,Peñuelas
+76148,Fraccionamiento,Misión Bucareli Norte
+76148,Fraccionamiento,Desarrollo Centro Norte
+76148,Fraccionamiento,Misión Riviera
+76148,Fraccionamiento,El Castaño
+76148,Fraccionamiento,El Castaño II
+76148,Fraccionamiento,Mallorca
+76148,Fraccionamiento,Mirador San Xavier
+76148,Fraccionamiento,Paseos de Milos
+76148,Colonia,Nueva Esperanza
+76148,Fraccionamiento,Paseos de Rodas
+76148,Fraccionamiento,Paseos de Creta
+76148,Condominio,Quinta Los Sabinos
+76148,Fraccionamiento,Da Rosa
+76148,Colonia,Heberto Castillo
+76148,Fraccionamiento,Floresta
+76148,Fraccionamiento,Portal de Santiago
+76148,Colonia,Las Maravillas
+76148,Fraccionamiento,El Monte
+76148,Fraccionamiento,Terrazas del Mirador
+76148,Colonia,Lomas de San Pedrito
+76148,Colonia,Amalia Solórzano
+76148,Colonia,Los Sabinos
+76148,Colonia,San Pedrito Ecológico
+76148,Colonia,Ricardo Flores Magón
+76148,Colonia,San Pedrito Peñuelas I
+76148,Colonia,San Pedrito Peñuelas II
+76148,Colonia,San Pedrito Peñuelas III
+76148,Colonia,San Pedrito Peñuelas IV
+76148,Colonia,Libertad
+76148,Colonia,Lomas de San Pedrito (Sección Portales)
+76148,Colonia,Reforma Agraria Radical
+76148,Colonia,Villas de Santiago
+76148,Colonia,Cuesta Azul
+76148,Fraccionamiento,San Pedrito los Arcos
+76148,Fraccionamiento,El Parque
+76148,Colonia,Unidad Nacional
+76148,Fraccionamiento,Belén
+76148,Colonia,El Vergel
+76148,Colonia,Los Padilla
+76148,Fraccionamiento,Eurípides
+76148,Fraccionamiento,Villas Fontana
+76148,Fraccionamiento,Los Ciruelos
+76148,Fraccionamiento,Jardines de Santiago
+76148,Colonia,Bosques de la Hacienda
+76148,Colonia,Bosques de Buenavista
+76148,Colonia,Ampliación Amalia Solórzano
+76148,Colonia,Paseos del Pedregal
+76148,Colonia,Colinas de San Pablo
+76148,Colonia,Nuevo San Pedrito
+76148,Fraccionamiento,Paseos de la Cuesta
+76148,Fraccionamiento,La Rueca
+76148,Fraccionamiento,Valle de San Pedrito Peñuelas
+76148,Colonia,Anexo a la Ecólogia
+76148,Colonia,La Ladera
+76148,Fraccionamiento,Alameda Residencial
+76148,Condominio,Orion
+76148,Fraccionamiento,Jardines de Villas de Santiago
+76148,Colonia,Bosques de Iturbide
+76148,Fraccionamiento,Rincones del Parque
+76149,Fraccionamiento,Misión San Jerónimo
+76149,Fraccionamiento,Misión de Concá
+76150,Unidad habitacional,Constituyentes FOVISSSTE
+76150,Equipamiento,La Estación F.F.C.C.
+76150,Colonia,La Florida
+76150,Colonia,La Era
+76150,Colonia,La Piedad
+76150,Colonia,Los Alcanfores
+76150,Colonia,Los Fresnos
+76150,Colonia,Los Molinos
+76150,Colonia,Molinos de la Era
+76150,Unidad habitacional,La Popular
+76150,Colonia,San Roque
+76150,Equipamiento,Los Alcanfores Sección Sur
+76150,Fraccionamiento,Rinconada los Pirules
+76150,Zona industrial,Parque Industrial la Montaña
+76150,Condominio,Felipe Ángeles
+76150,Fraccionamiento,San Pablo Tecnológico
+76150,Colonia,Villas Tecnológico
+76150,Colonia,Los Vitrales
+76150,Unidad habitacional,Tecnológico 2000
+76150,Fraccionamiento,Géminis
+76150,Unidad habitacional,San Roque
+76150,Equipamiento,Los Alcanfores Sección Norte
+76150,Colonia,El Fenix
+76150,Colonia,Asalias
+76150,Fraccionamiento,Las Palomas
+76150,Fraccionamiento,Sauces
+76150,Fraccionamiento,Bugambilias
+76150,Fraccionamiento,Rinconada San José
+76154,Colonia,El Retablo
+76155,Colonia,Viveros de Querétaro
+76156,Colonia,Constituyentes de 1824
+76156,Colonia,Los Eucaliptos
+76156,Colonia,San Gregorio
+76157,Colonia,Santa Catarina
+76158,Colonia,España
+76158,Colonia,Las Peñitas
+76158,Colonia,El Porvenir
+76158,Colonia,Tecnológico
+76158,Fraccionamiento,Rinconada Pirules II
+76158,Fraccionamiento,Parques
+76158,Fraccionamiento,Las Peñas
+76158,Fraccionamiento,Departamental Parques
+76158,Fraccionamiento,Prados del Tecnológico
+76158,Fraccionamiento,Los Faroles
+76158,Unidad habitacional,Real del Parque
+76158,Fraccionamiento,Conjunto Victoria
+76159,Colonia,San Pablo
+76159,Colonia,Los Girasoles
+76159,Fraccionamiento,Rinconada San Joaquín
+76159,Fraccionamiento,Real Jurica
+76159,Fraccionamiento,La Cima
+76159,Fraccionamiento,Balcón Campestre
+76159,Fraccionamiento,Querétaro
+76159,Fraccionamiento,Fresnos
+76159,Zona industrial,Parque Industrial 5 de Febrero
+76159,Fraccionamiento,Real de San Pablo
+76160,Fraccionamiento,Álamos 1a Sección
+76160,Fraccionamiento,Álamos 2a Sección
+76160,Colonia,Álamos 3a Sección
+76160,Colonia,El Cerrito
+76160,Colonia,El Tepetate
+76160,Colonia,Las Brujas
+76160,Colonia,Las Hadas
+76160,Fraccionamiento,Residencial Parque del Álamo
+76160,Colonia,Privada Bugambilias
+76160,Colonia,Romy
+76160,Condominio,Montecarlo
+76160,Fraccionamiento,Rinconada de los Alamos
+76164,Colonia,Las Rosas
+76165,Unidad habitacional,Nacozari
+76165,Colonia,Los Cedros
+76165,Colonia,Margaritas
+76165,Colonia,San Sebastián
+76165,Colonia,Guadalupe Victoria (SAHOP)
+76165,Fraccionamiento,Los Claustros
+76166,Colonia,La Trinidad
+76168,Colonia,Las Gemas
+76168,Colonia,Lindavista
+76168,Colonia,Industria del Hierro
+76168,Fraccionamiento,Rinconada Jacarandas
+76168,Colonia,Quinta la Laborcilla
+76168,Fraccionamiento,Claustros del Parque
+76168,Fraccionamiento,Lomas de Lindavista
+76168,Zona comercial,Mega Plaza
+76168,Condominio,Residencial Bosques
+76169,Zona comercial,Plaza del Parque
+76169,Zona comercial,Plaza Boulevares
+76169,Unidad habitacional,Privada la Laborcilla
+76170,Colonia,La Capilla
+76170,Colonia,Eucaliptos I
+76170,Colonia,Eucaliptos II
+76170,Colonia,Eucaliptos III
+76175,Colonia,Los Virreyes
+76176,Colonia,Prados de la Capilla
+76177,Fraccionamiento,Residencial Gema
+76177,Fraccionamiento,Galindas Residencial
+76177,Colonia,Modelo
+76177,Colonia,Granja las Torres
+76177,Fraccionamiento,Venezziano
+76177,Fraccionamiento,Villas de la Carambada
+76177,Fraccionamiento,La Capilla
+76177,Fraccionamiento,La Carambada
+76177,Fraccionamiento,Residencial Frondoso
+76177,Fraccionamiento,Carolina
+76177,Colonia,Demetrio Vallejo
+76177,Colonia,Frida Kahlo
+76177,Fraccionamiento,Residencial La Gloria
+76177,Fraccionamiento,Villas de San Antonio
+76177,Fraccionamiento,Residencial Villa Jardín
+76177,Fraccionamiento,Residencial la Toscana
+76177,Fraccionamiento,Provincia Santa Elena
+76177,Fraccionamiento,Hacienda Galindo
+76178,Colonia,Ensueño
+76178,Colonia,Villa Las Arboledas
+76178,Colonia,El Rosario
+76178,Condominio,Villa Las Arboledas
+76178,Colonia,La Reja
+76178,Colonia,La Sandía
+76178,Fraccionamiento,Residencial los Ángeles
+76179,Colonia,Santiago
+76179,Colonia,El Sillar
+76179,Fraccionamiento,Residencial Italia
+76179,Fraccionamiento,Quinta Alicia
+76179,Equipamiento,Comisión Estatal de Aguas
+76180,Fraccionamiento,El Jacal
+76180,Colonia,Jardines de la Hacienda
+76180,Colonia,La Granja
+76180,Colonia,Las Plazas
+76180,Colonia,Orquídeas
+76180,Zona comercial,Plaza Eugenia
+76180,Fraccionamiento,Misión Punta la Joya
+76180,Fraccionamiento,Misión La Joya
+76180,Colonia,Magisterial
+76180,Fraccionamiento,La Joya
+76180,Colonia,Anáhuac
+76185,Colonia,Mansiones del Valle
+76185,Condominio,Misión Campestre
+76185,Fraccionamiento,Hacienda San Miguel
+76185,Fraccionamiento,Claustros del Campestre
+76190,Colonia,Club Campestre
+76190,Colonia,Del Valle
+76190,Colonia,Lomas de Querétaro
+76190,Fraccionamiento,Rincón de San Antonio
+76190,Colonia,Los Pilares
+76197,Colonia,Fidel Velázquez Sánchez
+76199,Fraccionamiento,Prados del Campestre
+76210,Pueblo,Jofrito
+76210,Pueblo,La Estacada
+76210,Pueblo,La Gotera
+76211,Pueblo,Ojo de Agua
+76212,Pueblo,El Rincón de Ojo de Agua
+76212,Ranchería,Guadalupe (La Lagrima)
+76212,Ranchería,El Raspiño
+76212,Pueblo,La Luz
+76212,Pueblo,Charape de los Pelones
+76212,Pueblo,La Cantera
+76213,Pueblo,La Palma
+76213,Colonia,La Versolilla
+76213,Pueblo,Palo Alto
+76214,Pueblo,La Estancia de Palo Dulce
+76215,Colonia,Jofre
+76215,Ranchería,San Antonio de Trojes
+76215,Zona industrial,Ampliación Parque Industrial Querétaro
+76215,Zona industrial,Parque Industrial Querétaro
+76216,Pueblo,Presa de Becerra
+76217,Pueblo,Cañada de la Monja
+76218,Pueblo,Loma del Chino
+76219,Pueblo,La Monja
+76220,Colonia,Lindavista
+76220,Pueblo,Montenegro
+76220,Pueblo,Puerto de Aguirre
+76220,Pueblo,San Miguelito
+76220,Pueblo,Santa Rosa de Jauregui
+76220,Colonia,Villas de Santa Rosa
+76220,Zona industrial,Microindustrial Santa Rosa
+76220,Colonia,Continental
+76220,Colonia,Las Rosas
+76220,Colonia,Lomas del Pedregal
+76220,Colonia,Valle Dorado
+76220,Colonia,Los Arquitos
+76220,Colonia,San Francisco
+76220,Colonia,Santa Lucia
+76220,Colonia,Francisco Villa
+76220,Colonia,Colinas de Santa Rosa
+76220,Colonia,Emiliano Zapata
+76220,Colonia,Las Lajitas
+76220,Colonia,El Pedregal
+76220,Colonia,Los Ángeles
+76220,Colonia,La Cruz
+76220,Colonia,Corregidora
+76220,Colonia,La Loma
+76220,Colonia,Arboledas
+76220,Colonia,Las Flores
+76220,Colonia,Benito Juárez
+76220,Fraccionamiento,Independencia
+76220,Zona industrial,Parque Industrial Polígono Empresarial
+76221,Pueblo,Cerro de la Cruz
+76221,Pueblo,Charape de la Joya
+76221,Pueblo,La Barreta
+76221,Pueblo,La Carbonera
+76221,Pueblo,La Joya
+76223,Pueblo,Pintillo
+76223,Pueblo,Pinto
+76223,Colonia,San Isidro Buenavista
+76223,Colonia,Santa Catarina
+76223,Colonia,Corea
+76223,Ranchería,La Esperanza
+76223,Colonia,Santa Catarina (Asociación de Colonos)
+76223,Colonia,Ampliación Piano
+76223,Fraccionamiento,Montenegro
+76223,Fraccionamiento,Varadero Residencial
+76223,Zona industrial,Parque Industrial San Isidro Business Park
+76223,Fraccionamiento,Hacienda Santa Rosa
+76224,Ranchería,La Puerta de Santiaguillo
+76224,Ranchería,Presita de San Antonio
+76224,Ranchería,Los Jiménez
+76224,Pueblo,Cerro Colorado (El Colorado)
+76224,Rancho,Los Pirules
+76224,Pueblo,Casa Blanca
+76224,Pueblo,Estancia de la Rochera
+76224,Pueblo,Pie de Gallo
+76224,Pueblo,San Isidro Viejo
+76224,Pueblo,El Herrero
+76224,Pueblo,Llano de la Rochera
+76224,Colonia,El Madroño
+76225,Pueblo,Buenavista
+76226,Fraccionamiento,San Isidro
+76226,Fraccionamiento,Lomas de Juriquilla
+76226,Colonia,Acequia Blanca
+76226,Pueblo,San José Buenavista
+76226,Fraccionamiento,Villas del Mesón
+76226,Fraccionamiento,Lomas de San Isidro
+76226,Fraccionamiento,Grand Preserve
+76226,Fraccionamiento,Grand Juriquilla
+76226,Fraccionamiento,Altarica
+76226,Fraccionamiento,Club Residencial Los Encinos
+76226,Fraccionamiento,Fuentes de la Villa Rica
+76226,Fraccionamiento,La Rica
+76226,Fraccionamiento,Quintalegre
+76226,Fraccionamiento,Terrazas
+76226,Fraccionamiento,Mattía Residencial
+76226,Fraccionamiento,La Arboleda II
+76226,Fraccionamiento,Juriquilla Campestre
+76226,Fraccionamiento,Real de Juriquilla
+76226,Fraccionamiento,Ecológico la Rica
+76226,Fraccionamiento,Jurica Misiones
+76226,Pueblo,Juriquilla
+76226,Fraccionamiento,Cuadrilla Juriquilla
+76226,Fraccionamiento,Loma Juriquilla
+76226,Fraccionamiento,Rincón del Lago
+76227,Pueblo,Cerro Prieto
+76227,Ranchería,Quintín Lozada
+76227,Ranchería,Los Muertos
+76227,Pueblo,El Patol
+76227,Colonia,El Tránsito
+76227,Ejido,La Purísima
+76228,Pueblo,La Tinaja de la Estancia
+76228,Pueblo,San Isidro el Alto
+76229,Pueblo,El Pie
+76229,Pueblo,Tlacote El Alto
+76229,Pueblo,El Nabo
+76229,Pueblo,Santa María del Zapote
+76229,Pueblo,Tlacote el Bajo
+76229,Pueblo,Santo Niño de Praga
+76229,Ranchería,El Puertecito
+76229,Fraccionamiento,Puertas de San Miguel
+76229,Colonia,La Nueva Palma
+76229,Ejido,Mesita de Mompani
+76229,Colonia,San Francisco de la Palma
+76229,Pueblo,Mompaní
+76230,Fraccionamiento,Jurica la Solana
+76230,Fraccionamiento,Punta Juriquilla
+76230,Fraccionamiento,Las Paulonias Campestre
+76230,Colonia,Las Mariposas
+76230,Fraccionamiento,Colinas de Juriquilla
+76230,Fraccionamiento,Hacienda Grande
+76230,Fraccionamiento,Rinconada Santini
+76230,Fraccionamiento,Altos Juriquilla
+76230,Fraccionamiento,Cumbres de Juriquilla
+76230,Fraccionamiento,Juriquilla la Condesa
+76230,Fraccionamiento,Gran Puerta Paraíso
+76230,Fraccionamiento,Paraíso
+76230,Fraccionamiento,Rincón del Ángel
+76230,Condominio,Tierra Verde Juriquilla
+76230,Fraccionamiento,Torre de Piedra
+76230,Fraccionamiento,Vive Hacienda Grande
+76230,Colonia,Universidades
+76230,Condominio,Handiko Residencial
+76230,Fraccionamiento,Jardines de Juriquilla
+76230,Fraccionamiento,Juriquilla Residencial
+76230,Fraccionamiento,La Herradura
+76230,Fraccionamiento,Los Naranjos II
+76230,Fraccionamiento,Los Naranjos III
+76230,Fraccionamiento,Misión Hacienda Grande
+76230,Colonia,Ermita Juriquilla
+76230,Zona industrial,Conjunto Industrial Luxar
+76230,Fraccionamiento,El Faro
+76230,Fraccionamiento,Cumbres del Lago
+76230,Fraccionamiento,Balcones de Juriquilla
+76230,Fraccionamiento,La Cañada Juriquilla
+76230,Fraccionamiento,Jurica Tolimán
+76230,Fraccionamiento,San Francisco Juriquilla
+76230,Fraccionamiento,Juriquilla Privada
+76230,Fraccionamiento,Paseo del Piropo
+76230,Fraccionamiento,Altavista Juriquilla
+76230,Colonia,La Solana
+76230,Fraccionamiento,Mayoral
+76230,Fraccionamiento,Nuevo Paraíso
+76230,Fraccionamiento,Paraíso Diamante
+76230,Fraccionamiento,Los Naranjos
+76230,Fraccionamiento,Jurica Acueducto
+76230,Colonia,Nuevo Juriquilla
+76230,Colonia,Rancho Largo
+76230,Fraccionamiento,Azteca
+76230,Fraccionamiento,Caletto
+76230,Fraccionamiento,Juriquilla Santa Fe
+76233,Colonia,El Huizachal de las Tetillas
+76235,Fraccionamiento,Campestre Huertas la Joya
+76235,Fraccionamiento,Puerta Verona
+76235,Fraccionamiento,Tres Cantos Residencial
+76235,Ranchería,El Rincón
+76235,Fraccionamiento,Sonterra
+76235,Fraccionamiento,Los Viñedos
+76237,Ranchería,San Pedrito el Alto (El Obraje)
+76237,Fraccionamiento,Altozano el Nuevo Querétaro
+76238,Colonia,Prados de Miranda
+76238,Colonia,Santa Juanita Miranda
+76238,Colonia,Las Águilas
+76238,Colonia,Nuevo Horizonte
+76238,Colonia,Prados del Mirador (Cuesta China)
